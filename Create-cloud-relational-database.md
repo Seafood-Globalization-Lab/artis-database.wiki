@@ -1,5 +1,7 @@
 > [!IMPORTANT]  
-> Using Heroku or other cloud databases platforms was abandoned as a way to distribute the ARTIS database in late 2024. The maintenance and performance did not provide a viable solution for the website or distributing data. This wiki page is here to archive and document the process formally used, this page was previously the README.md for this repo.
+> Using Heroku or other cloud databases platforms was abandoned as a way to distribute the ARTIS database in late 2024. The maintenance and performance did not provide a viable solution for the website or distributing data. This wiki page is here to archive and document the process formally used, this page was previously the README.md for this repo. 
+Follow this link for the [latest ARTIS database table and variable descriptions](https://github.com/Seafood-Globalization-Lab/artis-model/wiki/ARTIS-Database-Tables)
+
 
 # Configuring cloud and local ARTIS databases
 
