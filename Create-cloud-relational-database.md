@@ -1,4 +1,5 @@
-# Create cloud relational database
+> [!IMPORTANT]  
+> Using Heroku or other cloud databases platforms was abandoned as a way to distribute the ARTIS database in late 2024. The maintenance and performance did not provide a viable solution for the website or distributing data. This wiki page is here to archive and document the process formally used, this page was previously the README.md for this repo.
 
 # Configuring cloud and local ARTIS databases
 
