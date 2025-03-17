@@ -99,7 +99,7 @@ Repeat the following instructions for each table you want to update:
  - Right click on the existing table and select the "Delete/Drop" option
    
 <p align="center">
-  <img src="https://github.com/Seafood-Globalization-Lab/artis-database/blob/main/images/pgAdmin_delete_table.pngg" alt="drawing" width="30%"/>
+  <img src="https://github.com/Seafood-Globalization-Lab/artis-database/blob/main/images/pgAdmin_delete_table.png" alt="drawing" width="30%"/>
 </p>
 
 2. Right-click on the database name in drop down options
