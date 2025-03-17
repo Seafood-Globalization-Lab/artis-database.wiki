@@ -34,11 +34,11 @@ Instructions for seting up and managing cloud and local instances of the ARTIS d
 ![](https://github.com/Seafood-Globalization-Lab/artis-database/blob/main/images/heroku_resources_page.png)
 4. Click on "Heroku Postgres" in the list of resources available (this should open a new browser tab)
 <p align="center">
-  <img src="[./images/heroku_postgres.png](https://github.com/Seafood-Globalization-Lab/artis-database/blob/main/images/heroku_postgres.png)" alt="drawing" width="75%"/>
+  <img src="https://github.com/Seafood-Globalization-Lab/artis-database/blob/main/images/heroku_postgres.png" alt="drawing" width="75%"/>
 </p>
 5. Click on the "Credentials" tab
 <p align="center">
-  <img src="./images/heroku_postgres_credentials_page.png" alt="drawing" width="50%"/>
+  <img src="https://github.com/Seafood-Globalization-Lab/artis-database/blob/main/images/heroku_postgres_credentials_page.png" alt="drawing" width="50%"/>
 </p>
 6. Click on the arrow by "default 1 app" (this should provide a drop down set of options and details)
 7. Click on the "show" button to reveal the password for the database
@@ -51,11 +51,11 @@ Instructions for seting up and managing cloud and local instances of the ARTIS d
 2. Right click on the Server list on the left hand side
 3. Select Servers > Register > Server (this will open a new smaller window with additional settings)
 <p align="center">
-  <img src="./images/pgAdmin_connect_server.png" alt="drawing" width="50%"/>
+  <img src="https://github.com/Seafood-Globalization-Lab/artis-database/blob/main/images/pgAdmin_connect_server.png" alt="drawing" width="50%"/>
 </p>
 4. Enter a server name (this will only be a local name reference) like "HEROKU_ARTIS"
 <p align="center">
-  <img src="./images/pgAdmin_connect_server_general.png" alt="drawing" width="50%"/>
+  <img src="https://github.com/Seafood-Globalization-Lab/artis-database/blob/main/images/pgAdmin_connect_server_general.png" alt="drawing" width="50%"/>
 </p>
 5. Click on the "Connection" tab
 <p align="center">
