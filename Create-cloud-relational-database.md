@@ -60,7 +60,7 @@ Instructions for seting up and managing cloud and local instances of the ARTIS d
 </p>
 5. Click on the "Connection" tab
 <p align="center">
-  <img src="./images/pgAdmin_connection_tab.png" alt="drawing" width="50%"/>
+  <img src="https://github.com/Seafood-Globalization-Lab/artis-database/blob/main/images/pgAdmin_connection_tab.png" alt="drawing" width="50%"/>
 </p>
 The details needed to fill in the following information can be found on the Heroku credentials page we found earlier:
 
@@ -72,7 +72,7 @@ The details needed to fill in the following information can be found on the Hero
 11. Select Save password for future use
 12. Click on "Advanced" tab
 <p align="center">
-  <img src="./images/pgAdmin_connection_advanced_tab.png" alt="drawing" width="50%"/>
+  <img src="https://github.com/Seafood-Globalization-Lab/artis-database/blob/main/images/pgAdmin_connection_advanced_tab.png" alt="drawing" width="50%"/>
 </p>
 13. Enter the database name under the "DB restriction" field
 (There should now be a new database connection in your pgAdmin dropdown)
@@ -83,14 +83,14 @@ The details needed to fill in the following information can be found on the Hero
 3. Right-click on the database name in drop down options
 4. Select the "Query tool" option (this should open a window in pgAdmin)
 <p align="center">
-  <img src="./images/pgAdmin_query_tool.png" alt="drawing" width="30%"/>
+  <img src="https://github.com/Seafood-Globalization-Lab/artis-database/blob/main/images/pgAdmin_query_tool.png" alt="drawing" width="30%"/>
 </p>
 5. Run the SQL command "SELECT * FROM users;" (this should return immediately, with a table of the users that have access to the ARTIS API)
 
 ## Add new data to local database
 1. Find the tables drop down under the database connection options on the left hand side of pgAdmin
 <p align="center">
-  <img src="./images/pgAdmin_tables_dropdown.png" alt="drawing" width="30%"/>
+  <img src="https://github.com/Seafood-Globalization-Lab/artis-database/blob/main/images/pgAdmin_tables_dropdown.png" alt="drawing" width="30%"/>
 </p>
 
 Repeat the following instructions for each table you want to update:
@@ -99,7 +99,7 @@ Repeat the following instructions for each table you want to update:
  - Right click on the existing table and select the "Delete/Drop" option
    
 <p align="center">
-  <img src="./images/pgAdmin_delete_table.png" alt="drawing" width="30%"/>
+  <img src="https://github.com/Seafood-Globalization-Lab/artis-database/blob/main/images/pgAdmin_delete_table.pngg" alt="drawing" width="30%"/>
 </p>
 
 2. Right-click on the database name in drop down options
@@ -108,33 +108,33 @@ Repeat the following instructions for each table you want to update:
 5. Right-click the "Tables" dropdown and select "Refresh"
 
 <p align="center">
-  <img src="./images/pgAdmin_tables_refresh.png" alt="drawing" width="30%"/>
+  <img src="https://github.com/Seafood-Globalization-Lab/artis-database/blob/main/images/pgAdmin_tables_refresh.png" alt="drawing" width="30%"/>
 </p>
 
 6. Right-click on the table you just re-created, and select "Import/Export Data" (this will open a new dialog box)
 
 <p align="center">
-  <img src="./images/pgAdmin_table_import.png" alt="drawing" width="30%"/>
+  <img src="https://github.com/Seafood-Globalization-Lab/artis-database/blob/main/images/pgAdmin_table_import.png" alt="drawing" width="30%"/>
 </p>
 
 7. Confirm the "Import" tab is selected and use the "Filename" field to find the table data you would like to include.
 
 <p align="center">
-  <img src="./images/pgAdmin_import_general.png" alt="drawing" width="50%"/>
+  <img src="https://github.com/Seafood-Globalization-Lab/artis-database/blob/main/images/pgAdmin_import_general.png" alt="drawing" width="50%"/>
 </p>
 
 8. Select the "Options" tab
 9. Confirm the "Header" toggle is activated and the "NULL Strings" field has the value "NA"
 
 <p align="center">
-  <img src="./images/pgAdmin_import_options.png" alt="drawing" width="50%"/>
+  <img src="https://github.com/Seafood-Globalization-Lab/artis-database/blob/main/images/pgAdmin_import_options.png" alt="drawing" width="50%"/>
 </p>
 
 10. Select the "Columns" tab
 11. Make sure the "record_id" column IS NOT part of the "Columns to import" field. If it is please delete this column from the list.
 
 <p align="center">
-  <img src="./images/pgAdmin_import_columns.png" alt="drawing" width="50%"/>
+  <img src="https://github.com/Seafood-Globalization-Lab/artis-database/blob/main/images/pgAdmin_import_columns.png" alt="drawing" width="50%"/>
 </p>
 
 ## Directory and File Structure
