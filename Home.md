@@ -1,4 +1,4 @@
-Welcome to the `artis-database` wiki! These pages are to document processes related to the management of the ARTIS database and the scripts contained within the `artis-database` repo. The database strategy has evolved over time as the needs of the database has expanded. Deprecated workflows will be identified as "archived" and not deleted to preserve our workflow over time. 
+Welcome to the `artis-database` wiki! These pages are to document processes related to the management of the ARTIS database and the scripts contained within the `artis-database` repo. The database strategy has evolved over time as the needs of the database has changed (*i.e.* small team to distributed versions). Deprecated workflows will be identified as "archived" and not deleted to preserve our workflow over time. 
 
 Table of Contents:
 - Create local pgAdmin relational database
