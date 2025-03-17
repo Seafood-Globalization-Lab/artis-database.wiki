@@ -28,13 +28,13 @@ Instructions for seting up and managing cloud and local instances of the ARTIS d
 1. Sign into the [Heroku platform](https://www.heroku.com/)
 2. Click on the "artis" app
 
-![](./images/heroku_artis_app_page.png)
+![](https://github.com/Seafood-Globalization-Lab/artis-database/blob/main/images/heroku_artis_app_page.png)
 
 3. Click on the "Resources" tab
-![](./images/heroku_resources_page.png)
+![](https://github.com/Seafood-Globalization-Lab/artis-database/blob/main/images/heroku_resources_page.png)
 4. Click on "Heroku Postgres" in the list of resources available (this should open a new browser tab)
 <p align="center">
-  <img src="./images/heroku_postgres.png" alt="drawing" width="75%"/>
+  <img src="[./images/heroku_postgres.png](https://github.com/Seafood-Globalization-Lab/artis-database/blob/main/images/heroku_postgres.png)" alt="drawing" width="75%"/>
 </p>
 5. Click on the "Credentials" tab
 <p align="center">
